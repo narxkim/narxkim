@@ -45,43 +45,35 @@ Java·Spring Boot 기반의 백엔드 개발을 중심으로 프론트엔드와 
 
 ## Featured Projects
 
-### BUVA ERP
+#### BUVA ERP
 
 행정업무 통합 관리 및 문서 자동화 서비스
 
 - **담당 기능**　회의록·서명록 관리, AI 회의록 초안 생성
 - **기술 스택**　Java · Spring Boot · React · TypeScript · MySQL · OpenAI API
 
----
-
-### LOCO
+#### LOCO
 
 AI 기반 근골격계 유해요인조사 업무 지원 솔루션
 
 - **담당 기능**　UI/UX 설계, Electron 화면 개발, 분석 서비스 연동 참여
 - **기술 스택**　JavaScript · Electron · Python
 
----
-
-### MO:SI
+#### MO:SI
 
 개인 간 여행 상품 거래 플랫폼
 
 - **담당 기능**　회원 인증, 역할 전환, 비밀번호 재인증
 - **기술 스택**　Java · Spring Boot · Oracle
 
----
-
-### Water Project
+#### Water Project
 
 머신러닝 기반 낙동강 녹조 위험도 예측
 
 - **담당 기능**　2단계 분류 모델 개발, 지점별 임계값 조정
 - **기술 스택**　Python · XGBoost · Scikit-learn
 
----
-
-### JOBIT’s
+#### JOBIT’s
 
 청년 구직자 대상 IT 직무 탐색 서비스
 
