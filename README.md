@@ -45,48 +45,48 @@ Java·Spring Boot 기반의 백엔드 개발을 중심으로 프론트엔드와 
 
 ## Featured Projects
 
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="140">Project</th>
-      <th align="left" width="210">프로젝트 개요</th>
-      <th align="left" width="220">주요 담당 기능</th>
-      <th align="left" width="210">기술 스택</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="middle"><strong>BUVA ERP</strong></td>
-      <td valign="middle">행정업무 관리 및<br>문서 자동화</td>
-      <td valign="middle">회의록·서명록 관리<br>AI 회의록 초안 생성</td>
-      <td valign="middle">Java · Spring Boot<br>React · TypeScript<br>MySQL · OpenAI API</td>
-    </tr>
-    <tr>
-      <td valign="middle"><strong>LOCO</strong></td>
-      <td valign="middle">AI 기반 근골격계<br>유해요인조사 업무 지원</td>
-      <td valign="middle">UI/UX 설계<br>Electron 화면 개발<br>분석 서비스 연동 참여</td>
-      <td valign="middle">JavaScript · Electron<br>Python</td>
-    </tr>
-    <tr>
-      <td valign="middle"><strong>MO:SI</strong></td>
-      <td valign="middle">개인 간 여행 상품<br>거래 플랫폼</td>
-      <td valign="middle">회원 인증 및 역할 전환<br>비밀번호 재인증</td>
-      <td valign="middle">Java · Spring Boot<br>Oracle</td>
-    </tr>
-    <tr>
-      <td valign="middle"><strong>Water Project</strong></td>
-      <td valign="middle">낙동강 녹조<br>위험도 예측</td>
-      <td valign="middle">2단계 분류 모델 개발<br>지점별 임계값 조정</td>
-      <td valign="middle">Python · XGBoost<br>Scikit-learn</td>
-    </tr>
-    <tr>
-      <td valign="middle"><strong>JOBIT’s</strong></td>
-      <td valign="middle">청년 대상<br>IT 직무 탐색 서비스</td>
-      <td valign="middle">IT 적성검사 및 직무 추천<br>사용자 화면 구현</td>
-      <td valign="middle">Python · Streamlit</td>
-    </tr>
-  </tbody>
-</table>
+### BUVA ERP
+
+행정업무 통합 관리 및 문서 자동화 서비스
+
+- **담당 기능**　회의록·서명록 관리, AI 회의록 초안 생성
+- **기술 스택**　Java · Spring Boot · React · TypeScript · MySQL · OpenAI API
+
+---
+
+### LOCO
+
+AI 기반 근골격계 유해요인조사 업무 지원 솔루션
+
+- **담당 기능**　UI/UX 설계, Electron 화면 개발, 분석 서비스 연동 참여
+- **기술 스택**　JavaScript · Electron · Python
+
+---
+
+### MO:SI
+
+개인 간 여행 상품 거래 플랫폼
+
+- **담당 기능**　회원 인증, 역할 전환, 비밀번호 재인증
+- **기술 스택**　Java · Spring Boot · Oracle
+
+---
+
+### Water Project
+
+머신러닝 기반 낙동강 녹조 위험도 예측
+
+- **담당 기능**　2단계 분류 모델 개발, 지점별 임계값 조정
+- **기술 스택**　Python · XGBoost · Scikit-learn
+
+---
+
+### JOBIT’s
+
+청년 구직자 대상 IT 직무 탐색 서비스
+
+- **담당 기능**　IT 적성검사, 직무 추천, 사용자 화면 구현
+- **기술 스택**　Python · Streamlit
 
 ---
 
