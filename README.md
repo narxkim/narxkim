@@ -84,10 +84,9 @@ AI 기반 근골격계 유해요인조사 업무 지원 솔루션
 
 ## 🎯 Current Focus
 
-- 🤖 AI Solution Development
-- ☕ Spring Boot & Spring AI
-- 🧠 LLM & RAG
-- 💻 Backend Engineering
+- **Backend Engineering** — Spring Boot 기반 서버 설계 및 안정적인 데이터 처리
+- **AI Engineering** — LLM·RAG 기반 생성형 AI 서비스 개발
+- **AI Integration** — 기존 서비스와 AI 기술을 연계한 업무 자동화
 
 ---
 
