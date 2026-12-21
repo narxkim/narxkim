@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Nari-Kim-fullstack.svg" alt="Nari Kim — Full-Stack &amp; AI Developer" width="100%" />
+  <img src="./Nari-Kim-terminal.gif" alt="Nari Kim — Full-Stack &amp; AI Developer" width="100%" />
 </p>
 
 ---
