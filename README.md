@@ -6,9 +6,9 @@
 
 ## 👋 About Me
 
-I'm passionate about building AI-powered backend services with Spring Boot, Spring AI, and LLM technologies.
-
-This GitHub serves as the central hub for my learning journey, experiments, and software projects.
+사용자의 업무 흐름을 이해하고, 반복적인 작업과 불편함을 개선하는 개발을 지향합니다.<br>
+Java·Spring Boot 기반의 백엔드 개발을 중심으로 프론트엔드와 AI 기술을 연계한 서비스를 구현해 왔습니다.<br>
+기능을 구현한 후에도 결과를 꼼꼼하게 검토하고 개선하는 과정을 중요하게 생각합니다.
 
 ---
 
