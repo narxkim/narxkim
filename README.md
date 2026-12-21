@@ -1,16 +1,5 @@
-<h1 align="center">Nari Kim</h1>
-
 <p align="center">
-  AI Solution Developer • Backend Developer
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Solutions-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backend-24292F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-F97316?style=for-the-badge" />
+  <img src="./Nari-Kim-fullstack.svg" alt="Nari Kim — Full-Stack &amp; AI Developer" width="100%" />
 </p>
 
 ---
