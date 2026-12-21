@@ -12,57 +12,34 @@ Java·Spring Boot 기반의 백엔드 개발을 중심으로 프론트엔드와 
 
 ---
 
-## 🗂 GitHub Organizations
+## Tech Stack
 
-My repositories are organized by purpose.
-
-| Organization | Purpose |
-|--------------|---------|
-| 📚 **narxkim-learn** | Learning repositories, lecture materials, and study projects |
-| 🧪 **narxkim-lab** | Practice assignments, experiments, and proof-of-concepts |
-| 💻 **narxkim-dev** | Active software development projects |
-| 🚀 **narxkim-projects** | Completed projects and portfolio repositories |
-
----
-
-## 🔗 Quick Access
-
-| Organization | Link |
-|--------------|------|
-| 📚 Learn | https://github.com/narxkim-learn |
-| 🧪 Lab | https://github.com/narxkim-lab |
-| 💻 Development | https://github.com/narxkim-dev |
-| 🚀 Projects | https://github.com/narxkim-projects |
-
----
-
-## 📌 Development Workflow
-
-```text
-📚 Learn
-      │
-      ▼
-🧪 Experiment
-      │
-      ▼
-💻 Develop
-      │
-      ▼
-🚀 Completed Projects
-```
-
-```
-narxkim-learn
-        │
-        ▼
-narxkim-lab
-        │
-        ▼
-narxkim-dev
-        │
-        ▼
-narxkim-projects
-```
+<table>
+  <tr>
+    <td width="160"><strong>Languages</strong></td>
+    <td><img alt="Java" width="74" height="28" src="https://img.shields.io/badge/Java-D76A00?style=flat&amp;logo=openjdk&amp;logoColor=white" /> &nbsp; <img alt="Python" width="94" height="28" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" /> &nbsp; <img alt="JavaScript" width="119" height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=182434" /> &nbsp; <img alt="TypeScript" width="122" height="28" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" /></td>
+  </tr>
+  <tr>
+    <td width="160"><strong>Backend</strong></td>
+    <td><img alt="Spring Boot" width="130" height="28" src="https://img.shields.io/badge/Spring%20Boot-478421?style=flat&amp;logo=springboot&amp;logoColor=white" /> &nbsp; <img alt="Spring Security" width="158" height="28" src="https://img.shields.io/badge/Spring%20Security-478421?style=flat&amp;logo=springsecurity&amp;logoColor=white" /> &nbsp; <img alt="Spring AI" width="111" height="28" src="https://img.shields.io/badge/Spring%20AI-478421?style=flat&amp;logo=spring&amp;logoColor=white" /></td>
+  </tr>
+  <tr>
+    <td width="160"><strong>Frontend</strong></td>
+    <td><img alt="React" width="83" height="28" src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" /> &nbsp; <img alt="HTML5" width="91" height="28" src="https://img.shields.io/badge/HTML5-D64620?style=flat&amp;logo=html5&amp;logoColor=white" /> &nbsp; <img alt="CSS3" width="55" height="28" src="https://img.shields.io/badge/CSS3-1572B6?style=flat&amp;logo=css3&amp;logoColor=white" /> &nbsp; <img alt="Electron" width="102" height="28" src="https://img.shields.io/badge/Electron-2B2E3A?style=flat&amp;logo=electron&amp;logoColor=9FEAF9" /></td>
+  </tr>
+  <tr>
+    <td width="160"><strong>AI &amp; Data</strong></td>
+    <td><img alt="OpenAI API" width="102" height="28" src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat&amp;logo=openai&amp;logoColor=white" /> &nbsp; <img alt="Pandas" width="94" height="28" src="https://img.shields.io/badge/Pandas-150458?style=flat&amp;logo=pandas&amp;logoColor=white" /> &nbsp; <img alt="Scikit-learn" width="127" height="28" src="https://img.shields.io/badge/Scikit--learn-BD5700?style=flat&amp;logo=scikitlearn&amp;logoColor=white" /> &nbsp; <img alt="XGBoost" width="80" height="28" src="https://img.shields.io/badge/XGBoost-337AB7?style=flat" /></td>
+  </tr>
+  <tr>
+    <td width="160"><strong>Database</strong></td>
+    <td><img alt="MySQL" width="94" height="28" src="https://img.shields.io/badge/MySQL-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white" /> &nbsp; <img alt="Oracle" width="63" height="28" src="https://img.shields.io/badge/Oracle-D32323?style=flat&amp;logo=oracle&amp;logoColor=white" /> &nbsp; <img alt="PostgreSQL" width="127" height="28" src="https://img.shields.io/badge/PostgreSQL-4169A1?style=flat&amp;logo=postgresql&amp;logoColor=white" /></td>
+  </tr>
+  <tr>
+    <td width="160"><strong>Tools</strong></td>
+    <td><img alt="Git" width="60" height="28" src="https://img.shields.io/badge/Git-DE4527?style=flat&amp;logo=git&amp;logoColor=white" /> &nbsp; <img alt="GitHub" width="91" height="28" src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" /> &nbsp; <img alt="Figma" width="85" height="28" src="https://img.shields.io/badge/Figma-D84424?style=flat&amp;logo=figma&amp;logoColor=white" /></td>
+  </tr>
+</table>
 
 ---
 
